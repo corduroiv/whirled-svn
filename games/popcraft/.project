@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>PopCraft</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>com.adobe.flexbuilder.project.flexbuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>com.adobe.flexbuilder.project.actionscriptnature</nature>
+	</natures>
+	<linkedResources>
+		<link>
+			<name>[source path] assemblage-aspirin-src-as</name>
+			<type>2</type>
+			<locationURI>EXPORT_ROOT/assemblage/aspirin/src/as</locationURI>
+		</link>
+		<link>
+			<name>[source path] narya-src-main-as</name>
+			<type>2</type>
+			<locationURI>EXPORT_ROOT/assemblage/narya/src/main/as</locationURI>
+		</link>
+		<link>
+			<name>[source path] nenya-src-main-as</name>
+			<type>2</type>
+			<locationURI>EXPORT_ROOT/assemblage/nenya/src/main/as</locationURI>
+		</link>
+		<link>
+			<name>[source path] src</name>
+			<type>2</type>
+			<location>/Applications/Adobe Flash Builder 4/sdks/3.5.0/frameworks/projects/framework/src</location>
+		</link>
+		<link>
+			<name>[source path] vilya-src-main-as</name>
+			<type>2</type>
+			<locationURI>EXPORT_ROOT/assemblage/vilya/src/main/as</locationURI>
+		</link>
+		<link>
+			<name>[source path] whirled-contrib-src-as</name>
+			<type>2</type>
+			<locationURI>EXPORT_ROOT/whirled/contrib/src/as</locationURI>
+		</link>
+		<link>
+			<name>[source path] whirled-src-main-as</name>
+			<type>2</type>
+			<locationURI>EXPORT_ROOT/whirled/libraries/whirled/src/main/as</locationURI>
+		</link>
+	</linkedResources>
+</projectDescription>

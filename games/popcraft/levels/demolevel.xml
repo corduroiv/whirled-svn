@@ -1,0 +1,76 @@
+<root>
+    <Level
+        expertCompletionDays="1"
+        levelCompletionBonus="2000"
+        expertCompletionBonus="2500"
+        introText=""
+        playerName="demo"
+        playerBaseHealth="1">
+
+        <!-- Bases can't be damaged -->
+        <GameDataOverride disableDiurnalCycle="true">
+            <Units>
+                <Unit
+                    type="workshop"
+                    displayName="" description="" introText="" introText2="" baseMoveSpeed="0" hasRepulseForce="false" detectRadius="0" loseInterestRadius="0"
+                    maxHealth="150"
+                    collisionRadius="20">
+                    <ResourceCosts/>
+                    <Weapon damageType="crushing" damageMin="0" damageMax="0" cooldown="0" maxAttackDistance="1000"/>
+                    <Armor>
+                        <Damage type="crushing"     scale="0"/>
+                        <Damage type="piercing"     scale="0"/>
+                        <Damage type="explosion"    scale="0"/>
+                        <Damage type="colossus"     scale="0"/>
+                    </Armor>
+                </Unit>
+            </Units>
+            <PuzzleSettings>
+                <Resource type="white" frequency="1"/>
+                <Resource type="red" frequency="0.8"/>
+                <Resource type="blue" frequency="0.5"/>
+                <Resource type="yellow" frequency="0.3"/>
+            </PuzzleSettings>
+        </GameDataOverride>
+
+        <MapSettings backgroundName="school">
+            <BaseLocation x="377" y="198" team="0"/> <!-- First player is hidden -->
+            <BaseLocation x="80" y="240" team="2"/>
+            <BaseLocation x="622" y="240" team="1"/>
+        </MapSettings>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+        </AvailableUnits>
+
+        <AvailableSpells/>
+
+        <Computer
+            playerName="Ralph"
+            team="2"
+            baseHealth="1">
+            <RepeatingDays>
+                <Day repeatWaves="true">
+                    <Wave absoluteDelay="3" targetPlayerName="Jack"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="20" targetPlayerName="Jack"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="35"/>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+        <Computer
+            playerName="Jack"
+            team="1"
+            baseHealth="1">
+            <RepeatingDays>
+                <Day repeatWaves="true">
+                    <Wave absoluteDelay="4" targetPlayerName="Ralph"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="19" targetPlayerName="Ralph"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="35"/>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

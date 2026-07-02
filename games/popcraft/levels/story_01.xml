@@ -1,0 +1,55 @@
+<root>
+    <Level
+        expertCompletionDays="1"
+        levelCompletionBonus="500"
+        expertCompletionBonus="0"
+        maxResourcesScore="500"
+        newCreatureType="grunt"
+        introText=
+"The famed Weardd Academy
+  known the world 'round
+Caught fire last night
+  and burned to the ground.
+Foul play is suspected.
+A youth's rage misdirected?
+Now Headmaster Weardd
+  is nowhere to be found."
+        introText2="A massive fire has reduced the Academy to rubble. Ralph, that bastard, is taking advantage of the chaos to mount a small campaign against you. Turn your Flesh and Energy into Street-Walkers to tear down his workshop!"
+        playerName="Jack"
+        playerBaseHealth="50">
+
+        <GameDataOverride disableDiurnalCycle="true"/>
+
+        <MapSettings backgroundName="school">
+            <BaseLocation x="180" y="295" team="0"/>
+            <BaseLocation x="500" y="265" team="1"/>
+        </MapSettings>
+
+        <Hints>
+            <Hint>When you have enough Flesh and Energy, remember to create a Street-Walker by clicking the switch next to the puzzle. Create multiple Street-Walkers to destroy your opponent's workshop!</Hint>
+        </Hints>
+
+        <InitialResources>
+            <Resource type="white" amount="60"/>
+            <Resource type="blue" amount="20"/>
+        </InitialResources>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+        </AvailableUnits>
+
+        <AvailableSpells/>
+
+        <Computer playerName="Ralph" baseStartHealth="15" baseHealth="50" team="1">
+            <RepeatingDays>
+                <Day repeatWaves="true">
+                    <Wave delayBefore="15"><Unit type="grunt" count="1"/></Wave>
+                    <Wave delayBefore="40"><Unit type="grunt" count="1"/></Wave>
+                    <Wave delayBefore="25"/>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

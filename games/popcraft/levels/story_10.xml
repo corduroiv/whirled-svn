@@ -1,0 +1,203 @@
+<root>
+    <Level
+        expertCompletionDays="2"
+        levelCompletionBonus="1500"
+        expertCompletionBonus="2000"
+        introText=
+"Ralph says to Jack,
+ &quot;your self-loathing's apparent.
+&quot;What made you so mean?
+ &quot;Should we fault your parents?
+&quot;Do we blame society
+&quot;For your impropriety?
+&quot;Or perhaps your malice
+ &quot;is simply inherent.&quot;"
+        introText2="Ralph, Iris, and Ivy have you surrounded! Use the Bloodlust Infusion to enrage your creatures, and send them to smash your foes!"
+        newSpellType="bloodlust"
+        playerName="Jack"
+        playerBaseHealth="120">
+
+        <Hints>
+            <Hint>Bloodlusted creatures are more susceptible to attacks. Combine Bloodlust with Rigor Mortis to counter the weakening effects!</Hint>
+            <Hint>Make sure you have a group of Handy Men waiting for enemy Flesh Behemoths. Handy Men can safely slow a Behemoth down with their severed hand attacks.</Hint>
+        </Hints>
+
+        <GameDataOverride
+            spellDropScatterMin="15"
+            spellDropScatterMax="30"/>
+
+        <MapSettings backgroundName="wharf">
+            <BaseLocation x="70" y="185" team="0"/>
+            <BaseLocation x="642" y="185" team="1"/>
+            <BaseLocation x="590" y="115" team="1"/>
+            <BaseLocation x="590" y="335" team="1"/>
+            <SpellDropLocation x="250" y="160"/>
+        </MapSettings>
+
+        <InitialResources>
+            <Resource type="blue" amount="50"/>
+            <Resource type="yellow" amount="50"/>
+        </InitialResources>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+            <Unit type="courier"/>
+            <Unit type="colossus"/>
+        </AvailableUnits>
+
+        <AvailableSpells>
+            <Spell type="rigormortis"/>
+            <Spell type="bloodlust"/>
+        </AvailableSpells>
+
+        <Computer
+            playerName="Ralph"
+            baseHealth="120"
+            team="1">
+            <InitialSpells/>
+            <InitialDays>
+                <Day repeatWaves="false"
+                    spellDropCourierGroupSizeMin="0"
+                    spellDropCourierGroupSizeMax="0">
+
+                    <Wave absoluteDelay="1"><Unit type="heavy" count="2"/></Wave>
+                    <Wave absoluteDelay="5" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="8" spellCastChance="0.5"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="20" spellCastChance="0.5"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="95" spellCastChance="0.5"><Unit type="grunt" count="5"/></Wave>
+
+                </Day>
+            </InitialDays>
+            <RepeatingDays>
+                <!-- Colossus Day -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="6"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="1"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="6" spellCastChance="0.5"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="75" spellCastChance="1"><Unit type="colossus" count="1"/></Wave>
+                </Day>
+                <!-- Grunt Day -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="6"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="1"><Unit type="heavy" count="2"/></Wave>
+                    <Wave absoluteDelay="5" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="8" spellCastChance="0.5"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="20" spellCastChance="0.5"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="95" spellCastChance="0.5"><Unit type="grunt" count="6"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+        <Computer
+            playerName="Iris"
+            baseHealth="80"
+            team="1">
+            <InitialSpells/>
+            <InitialDays>
+                <Day repeatWaves="false"
+                    spellDropCourierGroupSizeMin="0"
+                    spellDropCourierGroupSizeMax="0">
+
+                    <Wave absoluteDelay="2"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="7" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="21" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="25"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="0.5"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="64" spellCastChance="0.5"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="82" spellCastChance="0.5"><Unit type="grunt" count="2"/></Wave>
+                </Day>
+            </InitialDays>
+            <RepeatingDays>
+                <!-- Colossus Day -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="5"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="5" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="74" spellCastChance="0.5"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="90"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="105"><Unit type="sapper" count="1"/></Wave>
+                </Day>
+                <!-- Grunt Day -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="5"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="2"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="7" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="21" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="25"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="0.5"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="64" spellCastChance="0.5"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="82" spellCastChance="0.5"><Unit type="grunt" count="2"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+        <Computer
+            playerName="Ivy"
+            baseHealth="80"
+            team="1">
+            <InitialSpells/>
+            <InitialDays>
+                <Day repeatWaves="false"
+                    spellDropCourierGroupSizeMin="0"
+                    spellDropCourierGroupSizeMax="0">
+
+                    <Wave absoluteDelay="3"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="7" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="22" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="28"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="37" spellCastChance="0.5"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="62" spellCastChance="0.5"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="84" spellCastChance="0.5"><Unit type="sapper" count="1"/></Wave>
+                </Day>
+            </InitialDays>
+            <RepeatingDays>
+                <!-- Colossus Day -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="8"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="5"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="74"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="95"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="110"><Unit type="sapper" count="1"/></Wave>
+                </Day>
+                <!-- Grunt Day -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="8"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="3"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="7" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="22" spellCastChance="0.5"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="28"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="37" spellCastChance="0.5"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="62" spellCastChance="0.5"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="84" spellCastChance="0.5"><Unit type="sapper" count="1"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

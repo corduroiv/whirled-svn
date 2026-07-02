@@ -1,0 +1,101 @@
+<root>
+    <Level
+        expertCompletionDays="1"
+        levelCompletionBonus="1000"
+        expertCompletionBonus="1000"
+        newCreatureType="courier"
+        newSpellType="rigormortis"
+        introText=
+"Jack's crew stops in Brighton,
+ with Ralph in pursuit.
+&quot;We'll make a small detour
+ &quot;in our prescribed route&quot;
+&quot;To settle our nerves -
+&quot;And restock our reserves
+&quot;With the scum that convenes
+ &quot;at homes of ill-repute.&quot;"
+        introText2=
+"When an Infusion appears on the battlefield, dispatch the Ladyfingers to grab it! Once retrieved, an Infusion can be used to strengthen your units for a limited amount of time. The more Ladyfingers you have on the battlefield, the faster each will move. Send a large group to prevent your opponent from getting a spell before you do!"
+        playerName="Jack"
+        playerBaseHealth="100">
+
+        <Hints>
+            <Hint>Grab those Infusions! When you create more Ladyfingers, they'll all move faster. Ensure that your opponent doesn't get any Infusions by creating more Ladyfingers than he does.</Hint>
+            <Hint>Infusions last for a limited time. Maximize the effectiveness of your Infusions by using them when you have a large number of creatures on the battlefield.</Hint>
+        </Hints>
+
+        <GameDataOverride
+            spellDropTimeMin="30"
+            spellDropTimeMax="30"/>
+
+        <MapSettings backgroundName="wharf">
+            <BaseLocation x="60" y="205" team="0"/>
+            <BaseLocation x="642" y="175" team="1"/>
+        </MapSettings>
+
+        <InitialResources/>
+
+        <InitialSpells>
+            <Spell type="rigormortis" amount="1"/>
+        </InitialSpells>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+            <Unit type="courier"/>
+        </AvailableUnits>
+
+        <AvailableSpells>
+            <Spell type="rigormortis"/>
+        </AvailableSpells>
+
+        <Computer
+            playerName="Ralph"
+            baseHealth="100"
+            team="1">
+            <InitialSpells>
+                <Spell type="rigormortis" amount="1"/>
+            </InitialSpells>
+            <InitialDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="7"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="2">
+
+                    <Wave absoluteDelay="2"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="20" spellCastChance="1"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="40"><Unit type="heavy" count="2"/></Wave>
+                    <Wave absoluteDelay="45"><Unit type="grunt" count="1" sapper="2"/></Wave>
+                    <Wave absoluteDelay="70"><Unit type="grunt" count="2" sapper="1"/></Wave>
+                    <Wave absoluteDelay="75"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="95"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="105"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="106"><Unit type="grunt" count="2"/></Wave>
+                </Day>
+            </InitialDays>
+            <RepeatingDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="4"
+                    noticeSpellDropAfterMax="4"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="2">
+
+                    <Wave absoluteDelay="2"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="20" spellCastChance="0.4"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="45" spellCastChance="0.4"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="46"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="70" spellCastChance="0.4"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="75"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="76"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="95" spellCastChance="0.4"><Unit type="grunt" count="4"/></Wave>
+                    <Wave absoluteDelay="105"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="106"><Unit type="grunt" count="2"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

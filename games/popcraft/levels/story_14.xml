@@ -1,0 +1,142 @@
+<root>
+    <Level
+        expertCompletionDays="4"
+        levelCompletionBonus="2500"
+        expertCompletionBonus="3000"
+        introText=
+"Ralph throws down the gauntlet:
+ &quot;That's enough of this fight!&quot;
+&quot;You've made it to London,
+ &quot;but this thing ends tonight.
+&quot;It's a duel you won't win -
+&quot;Please turn yourself in.
+&quot;Let's do this with comity.
+ &quot;Don't succumb to your spite.&quot;"
+        introText2=
+"With Pigsley's assistance, you've greatly optimized your creature creation process. You will create two creatures for every one you purchase. This is your chance to put Ralph down permanently!"
+        playerName="Jack"
+        playerBaseHealth="150">
+
+        <Hints>
+            <Hint>A solar eclipse will destroy your existing creatures, but does not prevent you from creating more immediately.</Hint>
+            <Hint>Don't bother attacking Ralph with small groups of creatures. Spend time gathering resources, and hit him with everything all at once!</Hint>
+        </Hints>
+
+        <GameDataOverride enableEclipse="true" initialDayPhase="eclipse">
+        </GameDataOverride>
+
+        <MapSettings backgroundName="city">
+            <BaseLocation x="75" y="145" team="0"/>
+            <BaseLocation x="632" y="185" team="1"/>
+            <BaseLocation x="632" y="285" team="1"/>
+            <SpellDropLocation x="300" y="300"/>
+        </MapSettings>
+
+        <InitialResources>
+            <Resource type="white" amount="0"/>
+            <Resource type="red" amount="0"/>
+            <Resource type="blue" amount="25"/>
+            <Resource type="yellow" amount="25"/>
+        </InitialResources>
+
+        <InitialSpells/>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+            <Unit type="courier"/>
+            <Unit type="colossus"/>
+        </AvailableUnits>
+
+        <AvailableSpells>
+            <Spell type="rigormortis"/>
+            <Spell type="bloodlust"/>
+            <Spell type="shuffle"/>
+        </AvailableSpells>
+
+        <Computer
+            playerName="Ralph"
+            baseHealth="450"
+            team="1">
+
+            <InitialDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="4"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="2"
+                    spellDropCourierGroupSizeMax="3">
+
+                    <Wave absoluteDelay="4" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="10" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="11" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="18" spellCastChance="0"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="19" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="26" spellCastChance="0"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="27" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="28" spellCastChance="0"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="38" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="41" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="44" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+
+                    <Wave absoluteDelay="60" spellCastChance="0"><Unit type="grunt" count="5"/></Wave>
+                    <Wave absoluteDelay="75" spellCastChance="0"><Unit type="grunt" count="5"/></Wave>
+                    <Wave absoluteDelay="77" spellCastChance="0"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="90" spellCastChance="1"><Unit type="grunt" count="5"/></Wave>
+
+                    <Wave absoluteDelay="95" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="98" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                </Day>
+            </InitialDays>
+            <RepeatingDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="4"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="2"
+                    spellDropCourierGroupSizeMax="3">
+
+                    <Wave absoluteDelay="4" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="10" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="11" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="18" spellCastChance="0"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="19" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="26" spellCastChance="0"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="27" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="28" spellCastChance="1"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="38" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="41" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="44" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+
+                    <Wave absoluteDelay="60" spellCastChance="0"><Unit type="grunt" count="5"/></Wave>
+                    <Wave absoluteDelay="75" spellCastChance="0"><Unit type="grunt" count="5"/></Wave>
+                    <Wave absoluteDelay="77" spellCastChance="1"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="80" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="83" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+
+                    <Wave absoluteDelay="95" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="98" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="101" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="104" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+        <Computer
+            playerName="Weardd"
+            baseHealth="1"
+            invincible="true"
+            team="1">
+
+            <InitialDays>
+                <Day repeatWaves="false"/>
+                <Day repeatWaves="false">
+                    <Wave absoluteDelay="1"><Unit type="boss" count="1"/></Wave>
+                </Day>
+            </InitialDays>
+        </Computer>
+
+    </Level>
+
+</root>

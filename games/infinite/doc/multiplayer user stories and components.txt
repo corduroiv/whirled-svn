@@ -1,0 +1,50 @@
+Multiplayer user stories:
+
+(yes these are weirdly pedantic and mickey mouse-ish - they're tests to make sure I haven't missed anything obvious given that the action is fairly complex.)
+
+Player 1 enacts the fruit machine story multiple times to obtain ladders and oil cans.
+
+Player 1 uses and climbs up a series of ladders, making sure to place at least 2 ladders side by 
+	side at some point.
+
+Player 1 enacts the oil story on one of the two side by side ladders.
+
+Player 2 enacts the 'second player oil story'.
+
+1. Fruit Machine Story:
+
+	1. The user enters the game.
+	2. There's a fruit machine on the base level
+	3. The fruit machine opens
+	4. The fruit machine supplies a ladder.
+	5. The ladder goes into the inventory.
+	6. The player can deploy the ladder on the board.
+	7. The player can climb the ladder.
+
+2. Oil Story:
+
+	1. The player enacts the fruit machine story.
+	2. The player goes to another fruit machine.
+	3. The player receives an oil can.
+	4. The player can apply the oil can to a ladder.
+	5. The player can no longer climb the ladder.
+
+3. Second player oil story.
+
+	1. The player climbs up a series of ladders left by the other player.
+	2. The player climbs up the non-oiled one of a pair of ladders that are side-by side.
+	3. The player moves onto the oiled ladder.
+	4. The player falls to the bottom of the oiled ladder.
+	5. The player can't climb up the ladder.
+
+Fruit machine story detail:
+    
+	The window opens and closes periodically.
+	The player walks up to the window.
+	If the window is closed, then nothing happens.
+	If the window opens while the player is standing there, the fruit machine turns.
+	If the window is open, then the fruit machine turns.
+	When the fruit machine finishes turning, the player is given an object.
+	The object appears in the player's inventory as an icon.
+    
+

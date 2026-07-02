@@ -1,0 +1,100 @@
+<root>
+    <Level
+        expertCompletionDays="1"
+        levelCompletionBonus="1000"
+        expertCompletionBonus="1500"
+        introText=
+"Ralph calls after Jack,
+  &quot;This has gone past bizarre.
+&quot;You've always been foul,
+  but this time it's too far.
+&quot;It's on YOUR cruel head
+&quot;That our teacher is dead!
+&quot;We all know the truth.
+ &quot;Now stop right where you are.&quot;"
+        introText2="Ralph has perfected the Flesh Behemoth, an enormous collection of random body parts capable of crushing lesser units instantly.
+
+He's sending several your way, but he'll be vulnerable for a short while after the attack. Swarm the Behemoths with Handy Men and Street-Walkers to slow their progress and take them down, then make your move!"
+        playerName="Jack"
+        playerBaseHealth="100">
+
+        <Hints>
+            <Hint>A solitary creature will be quickly flattened by an enemy Flesh Behemoth. Behemoths move and attack more slowly when they're swarmed by large groups of creatures.</Hint>
+            <Hint>Make sure you have a group of Handy Men waiting for enemy Flesh Behemoths. Handy Men can safely slow a Behemoth down with their severed hand attacks.</Hint>
+        </Hints>
+
+        <MapSettings backgroundName="wharf">
+            <BaseLocation x="60" y="205" team="0"/>
+            <BaseLocation x="642" y="175" team="1"/>
+        </MapSettings>
+
+        <InitialResources/>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+            <Unit type="courier"/>
+        </AvailableUnits>
+
+        <AvailableSpells>
+            <Spell type="rigormortis"/>
+        </AvailableSpells>
+
+        <Computer playerName="Ralph" baseHealth="100" team="1">
+            <InitialSpells/>
+            <InitialDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="8"
+                    noticeSpellDropAfterMax="8"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="10"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="20"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="30"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="70"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="71"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="80"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="100"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="103"><Unit type="grunt" count="2"/></Wave>
+                </Day>
+            </InitialDays>
+            <RepeatingDays>
+                <!-- Two Behemoths, less spell casting -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="7"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="2">
+
+                    <Wave absoluteDelay="10"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="20"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="30"><Unit type="heavy" count="2"/></Wave>
+                    <Wave absoluteDelay="70"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="71" spellCastChance="0.4"><Unit type="grunt" count="5"/></Wave>
+                    <Wave absoluteDelay="80"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="100"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="103" spellCastChance="0.4"><Unit type="grunt" count="4"/></Wave>
+                </Day>
+                <!-- One Behemoth, more spell casting -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="7"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="2">
+
+                    <Wave absoluteDelay="10"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="30" spellCastChance="0.8"><Unit type="heavy" count="2"/></Wave>
+                    <Wave absoluteDelay="70"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="71" spellCastChance="0.8"><Unit type="grunt" count="5"/></Wave>
+                    <Wave absoluteDelay="80"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="100"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="103" spellCastChance="0.8"><Unit type="grunt" count="4"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

@@ -1,0 +1,99 @@
+<root>
+    <Level
+        expertCompletionDays="2"
+        levelCompletionBonus="2000"
+        expertCompletionBonus="2500"
+        introText=
+"&quot;So Jack, why'd you do it?
+ &quot;What's the source of your hate?&quot;
+Ralph goads his foe,
+ hoping he'll take the bait.
+&quot;Does it fill you with rage
+&quot;That I have you upstaged?
+&quot;Are you BURNING with envy?
+ &quot;Is that why you're irate?&quot;"
+        introText2="A group of Ralph's cronies has broken into your resource reserves and made off with large amounts of Flesh and Blood. You'll have an easier time harvesting Energy and Scrap, but you'll be hard-pressed to create a Flesh Behemoth."
+        playerName="Jack"
+        playerBaseHealth="150">
+
+        <Hints>
+            <Hint>Stay on the defensive until you've conserved enough Flesh and Blood to send a solid offense against Ivy!</Hint>
+            <Hint>Infusions will appear closer to your workshop when your opponent has the advantage. Construct a solid defense, collect Infusions, and hit Ivy with everything you've got when the time is right!</Hint>
+        </Hints>
+
+        <GameDataOverride>
+            <PuzzleSettings useSpecialPuzzleFrame="true">
+                <Resource type="white" frequency="0.5"/>
+                <Resource type="red" frequency="0.5"/>
+                <Resource type="blue" frequency="1"/>
+                <Resource type="yellow" frequency="1"/>
+            </PuzzleSettings>
+        </GameDataOverride>
+
+        <MapSettings backgroundName="city">
+            <BaseLocation x="75" y="145" team="0"/>
+            <BaseLocation x="622" y="265" team="1"/>
+        </MapSettings>
+
+        <InitialResources/>
+
+        <InitialSpells>
+            <Spell type="shuffle" amount="2"/>
+        </InitialSpells>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+            <Unit type="courier"/>
+            <Unit type="colossus"/>
+        </AvailableUnits>
+
+        <AvailableSpells>
+            <Spell type="rigormortis"/>
+            <Spell type="bloodlust"/>
+            <Spell type="shuffle"/>
+        </AvailableSpells>
+
+        <Computer
+            playerName="Ivy"
+            baseHealth="150"
+            team="1">
+            <InitialSpells/>
+            <RepeatingDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="6"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="3">
+
+                    <Wave absoluteDelay="2" spellCastChance="1"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="5"><Unit type="heavy" count="2"/></Wave>
+                    <Wave absoluteDelay="6" spellCastChance="1"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="7"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="8" spellCastChance="1"><Unit type="grunt" count="2"/></Wave>
+
+                    <Wave absoluteDelay="35" spellCastChance="1"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="38"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="39" spellCastChance="1"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="40"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="41" spellCastChance="1"><Unit type="grunt" count="2"/></Wave>
+
+                    <Wave absoluteDelay="50"><Unit type="sapper" count="1"/></Wave>
+
+                    <Wave absoluteDelay="59"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="60" spellCastChance="1"><Unit type="grunt" count="5"/></Wave>
+                    <Wave absoluteDelay="61"><Unit type="sapper" count="1"/></Wave>
+
+                    <Wave absoluteDelay="70"><Unit type="sapper" count="1"/></Wave>
+
+                    <Wave absoluteDelay="79"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="80" spellCastChance="1"><Unit type="grunt" count="7"/></Wave>
+                    <Wave absoluteDelay="81"><Unit type="sapper" count="1"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

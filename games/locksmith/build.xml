@@ -1,0 +1,26 @@
+<!-- build configuration -->
+<project name="locksmith" default="compile" basedir=".">
+
+  <!-- define some basic project parameters -->
+  <property name="app.name" value="Locksmith"/>
+  <property name="app.source-dir" value="src"/>
+  <property name="app.package-dir" value="locksmith"/>
+  <property name="app.type" value="game"/>
+  <property name="app.enable-server-agent" value="true"/>
+  <property name="app.server-agent-package-dir" value="locksmith/server"/>
+
+  <import file="../../../etc/project-include.xml"/>
+
+  <target name="furni">
+    <java jar="${flex.path}/lib/mxmlc.jar" fork="true" failonerror="true">
+      <arg value="-load-config"/>
+      <arg value="${etc.dir}/whirled-config.xml"/>
+      <arg value="-use-network=false"/>
+      <arg value="-compiler.source-path=${app.source-dir}"/>
+      <arg value="-file-specs"/>
+      <arg value="${app.source-dir}/${app.package-dir}/Furniture.as"/>
+      <arg value="-output"/>
+      <arg value="Furniture.swf"/>
+    </java>
+  </target>
+</project>

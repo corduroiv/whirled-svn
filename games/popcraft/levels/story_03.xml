@@ -1,0 +1,65 @@
+<root>
+    <Level
+        expertCompletionDays="1"
+        levelCompletionBonus="500"
+        expertCompletionBonus="500"
+        introText=
+"Without supervision,
+  decorum will crack.
+The children start fighting
+  and behavior turns black.
+The student body divides
+Into two opposed sides:
+One half follows Ralph;
+  the other backs Jack."
+        introText2=
+"Your creatures wither in the horrible sunlight! Use the daytime hours to stockpile materials and plan your next attack."
+        playerName="Jack"
+        playerBaseHealth="100">
+
+        <GameDataOverride initialDayPhase="night"/>
+
+        <MapSettings backgroundName="school">
+            <BaseLocation x="75" y="255" team="0"/>
+            <BaseLocation x="622" y="335" team="1"/>
+        </MapSettings>
+
+        <Hints>
+            <Hint>Delivery Boys and Street-Walkers don't mix. Wait until your Handy Men have detonated any Delivery Boys in the area, then send Street-Walkers to tear your opponent down!</Hint>
+            <Hint>The clock tower bells sound when dawn approaches. Take care not to send creatures out too close to sunrise, or they'll be destroyed before they have a chance to attack your opponent.</Hint>
+        </Hints>
+
+        <InitialResources/>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+        </AvailableUnits>
+
+        <AvailableSpells/>
+
+        <Computer playerName="Ralph" baseHealth="100" team="1">
+            <InitialDays>
+                <Day repeatWaves="false">
+                    <Wave absoluteDelay="20"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="40"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="60"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="80"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="109"><Unit type="sapper" count="10"/></Wave>
+                    <Wave absoluteDelay="110"><Unit type="grunt" count="12"/></Wave>
+                </Day>
+            </InitialDays>
+            <RepeatingDays>
+                <Day repeatWaves="false">
+                    <Wave absoluteDelay="5"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="25"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="55"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="85"><Unit type="sapper" count="3"/></Wave>
+                    <Wave absoluteDelay="86"><Unit type="grunt" count="2"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

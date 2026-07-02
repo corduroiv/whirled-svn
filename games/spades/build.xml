@@ -1,0 +1,17 @@
+<!-- build configuration -->
+<project name="spades" default="compile" basedir=".">
+
+  <!-- define some basic project parameters -->
+  <property name="app.name" value="Spades"/>
+  <property name="app.source-dir" value="src"/>
+  <property name="app.type" value="game"/>
+  <property name="app.enable-server-agent" value="true"/>
+
+  <!-- include the standard build script -->
+  <import file="../../../etc/project-include.xml"/>
+
+  <target name="dist" depends="compile">
+    <copy file="${app.name}.swf" tofile="/export/msoy/pages/media/f0ec60a8fc8125a0071877e1f06c10e8fc07270f.swf"/>
+  </target>
+
+</project>

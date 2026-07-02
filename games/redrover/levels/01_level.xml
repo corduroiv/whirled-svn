@@ -1,0 +1,121 @@
+<root>
+<Level	endCondition="timed"
+		endValue="360"
+		cellSize="25"
+		ownBoardZoom="2"
+		otherBoardZoom="1"
+		gemSpawnTimeMin="3"
+		gemSpawnTimeMax="3"
+		ownBoardSpeedBase="80"
+		otherBoardSpeedBase="90"
+		speedOffsetPerGem="-5"
+		slowTerrainSpeedMultiplier="0.5"
+		maxTurnOvershoot="8"
+		maxCarriedGems="10"
+		switchBoardsTime="3"
+		switchedBoardsInvincibleTime="3"
+		gotEatenTime="2"
+		returnHomeGemsMin="3"
+		eatPlayerPoints="25"
+		teammateScoreMultiplier="0.25">
+		
+	<GemValues>
+		<Index num="0" value="0"/>
+		<Index num="1" value="10"/>
+		<Index num="2" value="20"/>
+		<Index num="3" value="30"/>
+		<Index num="4" value="50"/>
+		<Index num="5" value="80"/>
+		<OutOfBoundsScale value="40"/>
+	</GemValues>
+	
+	<PlayerColors>
+		<Color value="0xFFFFFF"/>
+		<Color value="0x9FBCFF"/>
+		<Color value="0xFF0000"/>
+		<Color value="0x9C78E4"/>
+		<Color value="0x47880A"/>
+		<Color value="0x996633"/>
+		<Color value="0xFF8000"/>
+		<Color value="0x0000BB"/>
+		<Color value="0xFF6FCF"/>
+		<Color value="0x333333"/>
+	</PlayerColors>
+	
+	<MaleRobotNames>
+	   <Name value="Archibald"/>
+	   <Name value="Balthazar"/>
+	   <Name value="Clement"/>
+	   <Name value="Dagobert"/>
+	   <Name value="Eustatius"/>
+	   <Name value="Franz Joseph"/>
+	   <Name value="Guillaume"/>
+	   <Name value="Humbert"/>
+	   <Name value="Juan Carlos"/>
+	   <Name value="Leopold"/>
+	   <Name value="Thomas Frans"/>
+	   <Name value="Victor Amadeus"/>
+	</MaleRobotNames>
+	<FemaleRobotNames>
+		<Name value="Antoinette"/>
+		<Name value="Benedita"/>
+		<Name value="Clothilde"/>
+		<Name value="Ermentrude"/>
+		<Name value="Henriëtte Agnes"/>
+		<Name value="Hildegard"/>
+		<Name value="Leopoldina"/>
+		<Name value="Margaretha Désirée"/>
+		<Name value="Ninette"/>
+		<Name value="Petronilla"/>
+		<Name value="Tatiana Maria"/>
+	</FemaleRobotNames>
+	
+	<Terrain>
+		############################
+		##...........##...........##
+		##.####.####.##.####.####.##
+		##........................##
+		##.####.#.########.#.####.##
+		##......#....##....#......##
+		#######.####.##.####.#######
+		#######.#..........#.#######
+		#######.#.###..###.#.#######
+		##........#!....!#........##
+		#######.#.########.#.#######
+		#######.#..........#.#######
+		#######.#.########.#.#######
+		##...........##...........##
+		##.####.####.##.####.####.##
+		##...##..............##...##
+		####.##.#.########.#.##.####
+		##......#....##....#......##
+		##.#########.##.#########.##
+		##........................##
+		############################
+	</Terrain>
+	
+	<Objects>
+		############################
+		##...........##...........##
+		##P####.####.##.####.####P##
+		##........................##
+		##.####.#.########.#.####.##
+		##......#....##....#......##
+		#######.####.##.####.#######
+		#######.#..........#.#######
+		#######.#.###..###.#.#######
+		##........#......#........##
+		#######.#.########.#.#######
+		#######.#....YY....#.#######
+		#######.#.########.#.#######
+		##...........##...........##
+		##.####.####.##.####.####.##
+		##G..##..............##..G##
+		####.##.#.########.#.##.####
+		##......#....##....#......##
+		##.#########.##.#########.##
+		##........................##
+		############################
+	</Objects>
+</Level>
+</root>

@@ -1,0 +1,16 @@
+<!-- build configuration -->
+<project name="tangleword" default="compile" basedir=".">
+
+  <!-- define some basic project parameters -->
+  <property name="app.name" value="TangleWord"/>
+  <property name="app.type" value="game"/>
+  <property name="app.enable-server-agent" value="true" />
+
+  <property name="party" value="true" />
+
+  <property name="app.lib-extras" value="../../../lib/fl-components.swc"/>
+
+  <!-- include the standard build script -->
+  <import file="../../../etc/project-include.xml"/>
+
+</project>

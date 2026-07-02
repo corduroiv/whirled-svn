@@ -1,0 +1,118 @@
+<root>
+    <Level
+        expertCompletionDays="1"
+        levelCompletionBonus="1500"
+        expertCompletionBonus="2000"
+        introText=
+"Upon Iris and Ivy,
+ the precocious twins,
+Jack unloads this invective,
+ his mouth a cruel grin:
+&quot;You girls are dead ringers
+&quot;For these Ladyfingers!
+&quot;No wonder Ralph likes you.
+ &quot;You're both ugly as sin.&quot;"
+        introText2="A fire has broken out in your workshop! You're in danger of being overwhelmed by Ivy, who's attempting to exploit your weakness. Construct a solid defense, quickly!"
+        playerName="Jack"
+        playerBaseHealth="150"
+        playerBaseStartHealth="50">
+
+        <Hints>
+            <Hint>Infusions will appear closer to your workshop when your opponent has the advantage. Construct a solid defense, collect Infusions, and hit your opponent with everything you've got when the time is right!</Hint>
+        </Hints>
+
+        <MapSettings backgroundName="wharf">
+            <BaseLocation x="60" y="205" team="0"/>
+            <BaseLocation x="642" y="175" team="1"/>
+        </MapSettings>
+
+        <InitialResources>
+            <Resource type="blue" amount="40"/>
+            <Resource type="yellow" amount="40"/>
+        </InitialResources>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+            <Unit type="courier"/>
+            <Unit type="colossus"/>
+        </AvailableUnits>
+
+        <AvailableSpells>
+            <Spell type="rigormortis"/>
+        </AvailableSpells>
+
+        <Computer playerName="Ivy" baseHealth="150" team="1">
+            <InitialSpells/>
+            <InitialDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="5"
+                    noticeSpellDropAfterMax="5"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="2">
+
+                    <Wave absoluteDelay="3" spellCastChance="0.8"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="5" spellCastChance="0.8"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="10" spellCastChance="0.8"><Unit type="heavy" count="4"/></Wave>
+                    <Wave absoluteDelay="30" spellCastChance="0.8"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="0.8"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="38" spellCastChance="0.8"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="50" spellCastChance="0.8"><Unit type="heavy" count="2"/></Wave>
+                    <Wave absoluteDelay="80" spellCastChance="0.8"><Unit type="colossus" count="1"/></Wave>
+
+                </Day>
+            </InitialDays>
+            <RepeatingDays>
+                <!-- Easier day -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="4"
+                    spellDropCourierGroupSizeMin="2"
+                    spellDropCourierGroupSizeMax="3">
+
+                    <Wave absoluteDelay="3" spellCastChance="0.8"><Unit type="grunt" count="4"/></Wave>
+                    <Wave absoluteDelay="5" spellCastChance="0.8"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="10" spellCastChance="0.8"><Unit type="heavy" count="4"/></Wave>
+                    <Wave absoluteDelay="30" spellCastChance="0.8"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="0.8"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="38" spellCastChance="0.8"><Unit type="grunt" count="4"/></Wave>
+                    <Wave absoluteDelay="50" spellCastChance="0.8"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="60" spellCastChance="0.8"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="65" spellCastChance="0.8"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="70" spellCastChance="0.8"><Unit type="grunt" count="4"/></Wave>
+                    <Wave absoluteDelay="75" spellCastChance="0.8"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="80" spellCastChance="0.8"><Unit type="grunt" count="4"/></Wave>
+                    <Wave absoluteDelay="81" spellCastChance="0.8"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="90" spellCastChance="0.8"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="100" spellCastChance="0.8"><Unit type="sapper" count="5"/></Wave>
+                    <Wave absoluteDelay="105" spellCastChance="0.8"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="110" spellCastChance="0.8"><Unit type="grunt" count="1"/></Wave>
+
+                </Day>
+                <!-- Harder day -->
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="4"
+                    spellDropCourierGroupSizeMin="2"
+                    spellDropCourierGroupSizeMax="3">
+
+                    <Wave absoluteDelay="3" spellCastChance="0.8"><Unit type="grunt" count="4"/></Wave>
+                    <Wave absoluteDelay="5" spellCastChance="0.8"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="10" spellCastChance="0.8"><Unit type="heavy" count="4"/></Wave>
+                    <Wave absoluteDelay="30" spellCastChance="0.8"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="0.8"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="38" spellCastChance="0.8"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="50" spellCastChance="0.8"><Unit type="heavy" count="3"/></Wave>
+                    <Wave absoluteDelay="80" spellCastChance="0.8"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="90" spellCastChance="0.8"><Unit type="grunt" count="1"/></Wave>
+                    <Wave absoluteDelay="100" spellCastChance="0.8"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="105" spellCastChance="0.8"><Unit type="grunt" count="1"/></Wave>
+
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

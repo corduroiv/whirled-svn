@@ -1,0 +1,165 @@
+<root>
+    <Level
+        expertCompletionDays="2"
+        levelCompletionBonus="1500"
+        expertCompletionBonus="2000"
+        introText=
+"&quot;And so we've arrived, lads -
+ &quot;here's London at last!
+&quot;Let's locate dear dad
+ &quot;and finish this fast.
+&quot;I'm sure that mon père
+&quot;Can end this affair -
+&quot;His spite for the Ralphs
+ &quot;of the world's unsurpassed.&quot;"
+        introText2="You've enlisted the aid of Pigsley Perkins, your most loyal sycophant, to topple your enemies. Pigsley is a notoriously slow child, and prefers brute force over tactics. He will send a steady stream of creatures at your opponents, but don't expect deep strategy from him."
+        newSpellType="shuffle"
+        playerName="Jack"
+        playerBaseHealth="150">
+
+        <Hints>
+            <Hint>Bloodlusted creatures are more susceptible to attacks. Combine Bloodlust with Rigor Mortis to counter the weakening effects!</Hint>
+            <Hint>Make sure you have a group of Handy Men waiting for enemy Flesh Behemoths. Handy Men can safely slow a Behemoth down with their severed hand attacks.</Hint>
+        </Hints>
+
+        <GameDataOverride
+            spellDropScatterMin="15"
+            spellDropScatterMax="30"/>
+
+        <MapSettings backgroundName="city">
+            <BaseLocation x="88" y="145" team="0"/>
+            <BaseLocation x="88" y="245" team="0"/>
+            <BaseLocation x="635" y="115" team="1"/>
+            <BaseLocation x="635" y="325" team="1"/>
+            <SpellDropLocation x="350" y="150"/>
+        </MapSettings>
+
+        <InitialResources/>
+
+        <InitialSpells>
+            <Spell type="shuffle" amount="1"/>
+        </InitialSpells>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+            <Unit type="courier"/>
+            <Unit type="colossus"/>
+        </AvailableUnits>
+
+        <AvailableSpells>
+            <Spell type="rigormortis"/>
+            <Spell type="bloodlust"/>
+            <Spell type="shuffle"/>
+        </AvailableSpells>
+
+        <Computer
+            playerName="Pigsley"
+            baseHealth="100"
+            team="0">
+            <InitialSpells/>
+
+            <RepeatingDays>
+                <Day
+                    repeatWaves="true"
+                    spellDropCourierGroupSizeMin="0"
+                    spellDropCourierGroupSizeMax="0">
+
+                    <Wave delayBefore="2" targetPlayerName="Iris"><Unit type="grunt" count="1"/></Wave>
+                    <Wave delayBefore="2" targetPlayerName="Ivy"><Unit type="grunt" count="1"/></Wave>
+                    <Wave delayBefore="2" targetPlayerName="Iris"><Unit type="grunt" count="1"/></Wave>
+                    <Wave delayBefore="2" targetPlayerName="Ivy"><Unit type="grunt" count="1"/></Wave>
+                    <Wave delayBefore="20"/>
+                </Day>
+
+            </RepeatingDays>
+        </Computer>
+
+        <Computer
+            playerName="Iris"
+            baseHealth="150"
+            team="1">
+            <InitialSpells/>
+            <RepeatingDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="6"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="2">
+
+                    <Wave absoluteDelay="3" targetPlayerName="Jack"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="12" spellCastChance="1" targetPlayerName="Pigsley"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="1" targetPlayerName="Jack"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="60" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="62" targetPlayerName="Pigsley"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="74" targetPlayerName="Jack"><Unit type="heavy" count="2"/></Wave>
+                    <Wave absoluteDelay="75" spellCastChance="1" targetPlayerName="Pigsley"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="85" spellCastChance="1" targetPlayerName="Jack"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="100" spellCastChance="1" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="102" spellCastChance="1" targetPlayerName="Jack"><Unit type="grunt" count="1"/></Wave>
+                </Day>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="4"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="2" targetPlayerName="Jack"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="5" targetPlayerName="Pigsley"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="12" spellCastChance="1" targetPlayerName="Pigsley"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="18" spellCastChance="1" targetPlayerName="Jack"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="19" spellCastChance="1" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="34" spellCastChance="1" targetPlayerName="Jack"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="1" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="100" spellCastChance="1" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="102" spellCastChance="1" targetPlayerName="Jack"><Unit type="grunt" count="1"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+        <Computer
+            playerName="Ivy"
+            baseHealth="150"
+            team="1">
+            <InitialSpells/>
+            <RepeatingDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="4"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="2" targetPlayerName="Jack"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="5" targetPlayerName="Jack"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="12" spellCastChance="1" targetPlayerName="Pigsley"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="18" spellCastChance="1" targetPlayerName="Jack"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="19" spellCastChance="1" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="34" spellCastChance="1" targetPlayerName="Jack"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="1" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="100" spellCastChance="1" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="102" spellCastChance="1" targetPlayerName="Jack"><Unit type="grunt" count="1"/></Wave>
+                </Day>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="6"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="2">
+
+                    <Wave absoluteDelay="3" targetPlayerName="Jack"><Unit type="heavy" count="1"/></Wave>
+                    <Wave absoluteDelay="12" spellCastChance="1" targetPlayerName="Pigsley"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="35" spellCastChance="1" targetPlayerName="Jack"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="60" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="62" targetPlayerName="Pigsley"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="74" targetPlayerName="Jack"><Unit type="heavy" count="2"/></Wave>
+                    <Wave absoluteDelay="75" spellCastChance="1" targetPlayerName="Pigsley"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="85" spellCastChance="1" targetPlayerName="Jack"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="100" spellCastChance="1" targetPlayerName="Jack"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="102" spellCastChance="1" targetPlayerName="Jack"><Unit type="grunt" count="1"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

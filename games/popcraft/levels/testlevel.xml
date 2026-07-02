@@ -1,0 +1,57 @@
+<root>
+    <Level
+        expertCompletionDays="1"
+        levelCompletionBonus="2000"
+        expertCompletionBonus="2500"
+        introText="This is not a real level!"
+        playerName="Jack"
+        playerBaseHealth="100">
+
+        <GameDataOverride
+            disableDiurnalCycle="true"
+            spellDropTimeMin="3"
+            spellDropTimeMax="8"/>
+
+        <MapSettings backgroundName="city">
+            <BaseLocation x="60" y="185" team="0"/>
+            <BaseLocation x="622" y="115" team="1"/>
+            <BaseLocation x="622" y="295" team="1"/>
+        </MapSettings>
+
+        <InitialResources>
+            <Resource type="blue" amount="1000"/>
+            <Resource type="yellow" amount="1000"/>
+            <Resource type="red" amount="1000"/>
+            <Resource type="white" amount="1000"/>
+        </InitialResources>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+            <Unit type="courier"/>
+            <Unit type="colossus"/>
+        </AvailableUnits>
+
+        <AvailableSpells>
+            <Spell type="shuffle"/>
+            <Spell type="bloodlust"/>
+            <Spell type="rigormortis"/>
+        </AvailableSpells>
+
+        <Computer playerName="Ralph" baseHealth="500" team="1">
+            <RepeatingDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="1"
+                    noticeSpellDropAfterMax="1"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+        <Computer playerName="Ivy" baseHealth="500" team="1"/>
+
+    </Level>
+
+</root>

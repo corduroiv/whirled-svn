@@ -1,0 +1,61 @@
+<root>
+    <Level
+        expertCompletionDays="1"
+        levelCompletionBonus="500"
+        expertCompletionBonus="0"
+        maxResourcesScore="500"
+        newCreatureType="heavy"
+        introText=
+"How tragic! Weardd's body:
+ found lifeless and burned.
+After tireless service,
+  a grim end most unearned.
+This is cause for alarm!
+Who'll next come to harm?
+Till the perp's apprehended,
+  leave no stone unturned."
+        introText2=
+"Ralph's best friend, Iris, is creating Delivery Boys to reduce your workshop to rubble. The Handy Man can keep them at bay!"
+        playerName="Jack"
+        playerBaseHealth="70">
+
+        <GameDataOverride disableDiurnalCycle="true"/>
+
+        <MapSettings backgroundName="school">
+            <BaseLocation x="75" y="255" team="0"/>
+            <BaseLocation x="622" y="335" team="1"/>
+        </MapSettings>
+
+        <Hints>
+            <Hint>Delivery Boys and Street-Walkers don't mix. Wait until your Handy Men have detonated any Delivery Boys in the area, then send Street-Walkers to tear your opponent down!</Hint>
+        </Hints>
+
+        <InitialResources>
+            <Resource type="red" amount="100"/>
+            <Resource type="yellow" amount="40"/>
+        </InitialResources>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+        </AvailableUnits>
+
+        <AvailableSpells/>
+
+        <Computer playerName="Iris" baseHealth="70" team="1">
+            <RepeatingDays>
+                <Day repeatWaves="true">
+                    <Wave delayBefore="5"><Unit type="sapper" count="1"/></Wave>
+                    <Wave delayBefore="20"><Unit type="sapper" count="1"/></Wave>
+                    <Wave delayBefore="40"><Unit type="sapper" count="3"/></Wave>
+                    <Wave delayBefore="10"><Unit type="grunt" count="1"/></Wave>
+                    <Wave delayBefore="30"><Unit type="sapper" count="3"/></Wave>
+                    <Wave delayBefore="10"><Unit type="grunt" count="1"/></Wave>
+                    <Wave delayBefore="30"><Unit type="sapper" count="3"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

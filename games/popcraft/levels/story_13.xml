@@ -1,0 +1,131 @@
+<root>
+    <Level
+        expertCompletionDays="3"
+        levelCompletionBonus="2000"
+        expertCompletionBonus="2500"
+        introText=
+"Jack, crimson with fury,
+ his voice raised to a shriek:
+&quot;I can't wait to end you,
+ &quot;you plebeian freak!
+&quot;You've been a pain in the ass
+&quot;Since you first joined our class -
+&quot;Always Weardd's precious pet,
+ &quot;that daft old antique.&quot;"
+        introText2="Infusions are appearing on the battlefield in large numbers. Create Ladyfingers to snatch them before Ralph does!"
+        playerName="Jack"
+        playerBaseHealth="150">
+
+        <Hints>
+            <Hint>Remember to keep spare Flesh and Scrap, so that you're able to quickly create Ladyfingers when an Infusion appears.</Hint>
+        </Hints>
+
+        <GameDataOverride
+            spellDropTimeMin="10"
+            spellDropTimeMax="10"/>
+
+        <MapSettings backgroundName="city">
+            <BaseLocation x="75" y="145" team="0"/>
+            <BaseLocation x="622" y="265" team="1"/>
+        </MapSettings>
+
+        <InitialResources>
+            <Resource type="white" amount="60"/>
+            <Resource type="yellow" amount="50"/>
+        </InitialResources>
+
+        <InitialSpells>
+            <Spell type="shuffle" amount="1"/>
+        </InitialSpells>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+            <Unit type="courier"/>
+            <Unit type="colossus"/>
+        </AvailableUnits>
+
+        <AvailableSpells>
+            <Spell type="rigormortis"/>
+            <Spell type="bloodlust"/>
+            <Spell type="shuffle"/>
+        </AvailableSpells>
+
+        <Computer
+            playerName="Ralph"
+            baseHealth="150"
+            team="1">
+
+            <InitialSpells>
+                <Spell type="bloodlust" amount="1"/>
+            </InitialSpells>
+
+            <InitialDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="3"
+                    noticeSpellDropAfterMax="6"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="0" spellCastChance="0"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="7" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="9" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="11" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="13" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+
+                    <Wave absoluteDelay="20"><Unit type="heavy" count="8"/></Wave>
+
+                    <Wave absoluteDelay="45" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="48" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="52" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="55" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+
+                    <Wave absoluteDelay="60"><Unit type="heavy" count="4"/></Wave>
+
+                    <Wave absoluteDelay="75" spellCastChance="0"><Unit type="colossus" count="1"/></Wave>
+
+                    <Wave absoluteDelay="90" spellCastChance="0"><Unit type="grunt" count="4"/></Wave>
+                    <Wave absoluteDelay="92" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+
+                </Day>
+            </InitialDays>
+
+            <RepeatingDays>
+                <Day repeatWaves="false"
+                    noticeSpellDropAfterMin="4"
+                    noticeSpellDropAfterMax="7"
+                    spellDropCourierGroupSizeMin="1"
+                    spellDropCourierGroupSizeMax="1">
+
+                    <Wave absoluteDelay="0"><Unit type="heavy" count="8"/></Wave>
+
+                    <Wave absoluteDelay="2" spellCastChance="1"><Unit type="colossus" count="1"/></Wave>
+                    <Wave absoluteDelay="7" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="9" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="11" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="13" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="15" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+
+                    <Wave absoluteDelay="45" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="48" spellCastChance="1"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="52" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="55" spellCastChance="0"><Unit type="sapper" count="1"/></Wave>
+                    <Wave absoluteDelay="58" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+
+                    <Wave absoluteDelay="60"><Unit type="heavy" count="8" max="8"/></Wave>
+
+                    <Wave absoluteDelay="80" spellCastChance="0"><Unit type="colossus" count="1"/></Wave>
+
+                    <Wave absoluteDelay="100" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="102" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+                    <Wave absoluteDelay="108" spellCastChance="0"><Unit type="grunt" count="2"/></Wave>
+                    <Wave absoluteDelay="110" spellCastChance="0"><Unit type="sapper" count="2"/></Wave>
+
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>

@@ -1,0 +1,76 @@
+<root>
+    <Level
+        expertCompletionDays="1"
+        levelCompletionBonus="750"
+        expertCompletionBonus="750"
+        introText=
+"&quot;Listen, you lot,&quot; commands Jack,
+  &quot;Here's the plan:
+&quot;We'll travel to London
+  as quick as we can.
+&quot;As you're all aware,
+&quot;My father lives there;
+&quot;He'll determine Ralph's guilt-
+  he's a powerful man.&quot;"
+        introText2=
+"Iris and Ivy, the horrid twin sisters and trusted confidants of Ralph's, have both set up workshops nearby. They are manufacturing waves of Street-Walkers to tear you to pieces, but well-placed Delivery Boys can soften the advancing horde.
+
+Both girls must fall! Click an opponent's workshop to direct your creatures to it."
+        playerName="Jack"
+        playerBaseHealth="100">
+
+        <Hints>
+            <Hint>Focus on eliminating one of your opponents first. With one enemy out of the way, the other will fall more quickly.</Hint>
+            <Hint>When you create a creature, it will attack your selected enemy. Click an opponent's workshop to direct creatures to it.</Hint>
+        </Hints>
+
+        <MapSettings backgroundName="school">
+            <BaseLocation x="60" y="285" team="0"/>
+            <BaseLocation x="585" y="225" team="1"/>
+            <BaseLocation x="585" y="350" team="1"/>
+        </MapSettings>
+
+        <InitialResources>
+            <Resource type="blue" amount="50"/>
+            <Resource type="yellow" amount="50"/>
+        </InitialResources>
+
+        <AvailableUnits>
+            <Unit type="grunt"/>
+            <Unit type="heavy"/>
+            <Unit type="sapper"/>
+        </AvailableUnits>
+
+        <AvailableSpells/>
+
+        <Computer playerName="Iris" baseHealth="70" team="1">
+            <RepeatingDays>
+                <Day repeatWaves="false">
+                    <Wave absoluteDelay="30"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="80"><Unit type="grunt" count="3"/></Wave>
+                </Day>
+                <Day repeatWaves="false">
+                    <Wave absoluteDelay="5"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="55"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="105"><Unit type="grunt" count="3"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+        <Computer playerName="Ivy" baseHealth="70" team="1">
+            <RepeatingDays>
+                <Day repeatWaves="false">
+                    <Wave absoluteDelay="5"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="55"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="105"><Unit type="grunt" count="3"/></Wave>
+                </Day>
+                <Day repeatWaves="false">
+                    <Wave absoluteDelay="30"><Unit type="grunt" count="3"/></Wave>
+                    <Wave absoluteDelay="80"><Unit type="grunt" count="3"/></Wave>
+                </Day>
+            </RepeatingDays>
+        </Computer>
+
+    </Level>
+
+</root>
